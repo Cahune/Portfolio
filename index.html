@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#fcf8f1" />
+  <meta name="description" content="Game QA, Game Design and Ads Monetization portfolio." />
+  <title>Game Portfolio — Playful Studio</title>
+  <script>
+    (() => {
+      let saved;
+      try { saved = localStorage.getItem('portfolio-theme'); } catch {}
+      const theme = saved === 'light' || saved === 'dark' ? saved :
+        (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.dataset.theme = theme;
+      document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#211d27' : '#fcf8f1';
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="shell nav-wrap">
+      <a class="brand" href="#top" aria-label="Home"><span class="brand-icon">✿</span><span>Cahu<span class="brand-coral">.</span>portfolio</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-controls="mainNav" aria-expanded="false">☰ <span class="sr-only">Toggle menu</span></button>
+      <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+        <a href="#top" class="nav-active">Home</a><a href="#projects">Projects</a><a href="#expertise">Expertise</a><a href="#process">Process</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </nav>
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode"><i data-lucide="moon" class="theme-icon theme-icon-moon" aria-hidden="true"></i><i data-lucide="sun" class="theme-icon theme-icon-sun" aria-hidden="true"></i></button>
+      <a class="resume-button" href="assets/resume.pdf" target="_blank" rel="noopener" id="resumeLink">↗ Resume</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> GAME INDUSTRY PORTFOLIO <span class="spark">✳</span></div>
+        <h1 id="hero-title">My name is <span class="highlight coral">Tran Bao Chau</span></h1>
+        <p class="hero-sub">Game Tester / QA <span>•</span> Game Designer <span>•</span> Exploring Ads Monetization</p>
+        <p class="hero-description">I’ve been working in Game QA since March 2026, taking on Game Design responsibilities alongside QA since June. I’m now interested in exploring ads monetization — combining my experience in quality and design with a curiosity for how games grow.</p>
+        <div class="actions"><a class="btn btn-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a><a class="btn btn-secondary" href="#contact">Let's connect <span aria-hidden="true">→</span></a></div>
+        <div class="hero-footnote"><span class="tiny-star">✦</span> Looking for a suitable position!</div>
+      </div>
+      <div class="hero-visual" aria-label="Illustrative preview of game work">
+        <div class="visual-decoration deco-one"></div><div class="visual-decoration deco-two"></div>
+        <div class="hero-window">
+          <div class="window-top"><div class="window-dots"><i></i><i></i><i></i></div><span>My creative playground</span><span>↗</span></div>
+          <div class="game-world">
+            <div class="playground-grid">
+                <div class="play-card main-card">
+                    <img src="assets/images/Pic1.webp" alt="Gameplay screenshot" class="play-img" />
+                </div>
+
+                <div class="play-side">
+                    <div class="play-card side-card">
+                        <img src="assets/images/Pic2.webp" alt="Secondary gameplay screenshot" class="play-img" />
+                    </div>
+
+                    <button class="play-card sheet-card" id="openSheetBtn" type="button">
+                        <img src="assets/images/Sheet.webp" alt="Design and QA sheet" class="play-img play-img-sheet" />
+                    </button>
+                </div>
+            </div>
+        </div>
+        </div>
+        <div class="float-note note-qa"><span class="note-icon">✓</span><div><strong>Game QA</strong><small>Test · Improve · Validate</small></div></div>
+        <div class="float-note note-design"><span class="note-icon">✦</span><div><strong>Game Design</strong><small>Imagine · Iterate · Play</small></div></div>
+        <div class="float-sticker">100%<br><small>curiosity!</small></div>
+      </div>
+    </section>
+    <section class="expertise-section" id="expertise" aria-labelledby="expertise-title">
+      <div class="shell">
+        <div class="section-heading"><div><p class="kicker">WHAT I BRING TO THE TEAM</p><h2 id="expertise-title">Three ways I <span class="scribble">make an impact.</span></h2></div><p>From creating a system to finding its edge cases — I care about every step of the player's journey.</p></div>
+        <div class="expertise-grid">
+          <article class="expertise-card qa-card"><div class="expertise-icon">⌕</div><span class="micro-label">01 / QUALITY</span><h3>Game QA</h3><p>Keeping gameplay reliable, polished and player-ready through structured testing.</p><div class="chip-set"><span>Bug reporting</span><span>Test cases</span><span>Regression</span><span>Regression</span></div></article>
+          <article class="expertise-card design-card"><div class="expertise-icon">✦</div><span class="micro-label">02 / CREATIVITY</span><h3>Game Design</h3><p>Turning ideas into delightful mechanics, balanced systems and engaging moments.</p><div class="chip-set"><span>Game systems</span><span>Balancing</span><span>GDD</span></div></article>
+          <article class="expertise-card ads-card"><div class="expertise-icon">↗</div><span class="micro-label">03 / GROWTH</span><h3>Ads Monetization</h3><p>Exploring player-friendly ad strategies that support long-term game health.</p><div class="chip-set"><span>Rewarded ads</span><span>eCPM</span><span>A/B testing</span></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="projects-section shell" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading project-heading"><div><p class="kicker">A LITTLE BIT OF WHAT I DO</p><h2 id="projects-title">Selected <span class="scribble">projects.</span> <span class="tiny-confetti">✳</span></h2></div><p>Four case-study templates showing how I approach quality, design and monetization.</p></div>
+      <div class="projects-toolbar"><div class="filters" role="group" aria-label="Filter projects"><button type="button" data-filter="all" class="active" aria-pressed="true">All work <span>04</span></button><button type="button" data-filter="qa" aria-pressed="false">Game QA</button><button type="button" data-filter="design" aria-pressed="false">Game Design</button><button type="button" data-filter="ads" aria-pressed="false">Monetization</button></div><p class="project-count" id="projectCount" aria-live="polite">Showing 4 projects</p></div>
+      <div class="projects-grid" id="projectGrid">
+        <article class="project-card" data-categories="qa" data-project="qa"><div class="project-art art-qa"><div class="art-overline">QA WORKFLOW</div><div class="illustration-clipboard"><div class="clip"></div><div class="checkline">✓ <span></span></div><div class="checkline">✓ <span></span></div><div class="checkline">✓ <span></span></div></div><div class="art-bug">✱</div><div class="art-spark">✦</div></div><div class="project-info"><div class="project-meta"><span class="type-pill qa-pill">GAME QA</span><span>Professional experience template</span></div><h3>Game Quality Assurance</h3><p>Test strategy, bug investigation and release confidence for a mobile game.</p><button type="button" class="project-link" data-open="qa">Explore case study <span>↗</span></button></div></article>
+        <article class="project-card" data-categories="design" data-project="design"><div class="project-art art-design"><div class="art-overline">GAME SYSTEMS</div><div class="tile tile-one">★</div><div class="tile tile-two">◆</div><div class="tile tile-three">✿</div><div class="route-line"></div><div class="art-label">LEVEL UP!</div></div><div class="project-info"><div class="project-meta"><span class="type-pill design-pill">GAME DESIGN</span><span>Professional experience template</span></div><h3>Gameplay & Systems Design</h3><p>Gameplay loops, progression mechanics and thoughtful balancing decisions.</p><button type="button" class="project-link" data-open="design">Explore case study <span>↗</span></button></div></article>
+        <article class="project-card" data-categories="qa design" data-project="feature"><div class="project-art art-feature"><div class="art-overline">DESIGN × VALIDATE</div><div class="reward-box"><span>DAILY REWARD</span><strong>★</strong><div>DAY 1 ✓ &nbsp; DAY 2 ✓ &nbsp; DAY 3 ?</div></div><div class="feature-sticker">+25 <small>COINS</small></div></div><div class="project-info"><div class="project-meta"><span class="type-pill feature-pill">DESIGN + QA</span><span>Cross-functional case study</span></div><h3>Feature Design & QA Validation</h3><p>Design and test a daily reward system, from logic to edge-case validation.</p><button type="button" class="project-link" data-open="feature">Explore case study <span>↗</span></button></div></article>
+        <article class="project-card" data-categories="ads design qa" data-project="ads"><div class="project-art art-ads"><div class="art-overline">PLAYER-FRIENDLY GROWTH</div><div class="ad-window"><div class="ad-play">▶</div><strong>WATCH & EARN</strong><span>+100 COINS</span></div><div class="ad-coin coin-one">★</div><div class="ad-coin coin-two">★</div></div><div class="project-info"><div class="project-meta"><span class="type-pill ads-pill">ADS STRATEGY</span><span>Independent concept study</span></div><h3>Rewarded Ads Monetization</h3><p>Ad placement, simulation-based revenue thinking and A/B test planning.</p><button type="button" class="project-link" data-open="ads">Explore case study <span>↗</span></button></div></article>
+      </div>
+      <div class="projects-note">✳ These are example project structures. Replace the descriptions and results with your own verified experience before applying.</div>
+    </section>
+    <section class="process-section" id="process"><div class="shell process-layout"><div><p class="kicker">MY WAY OF WORKING</p><h2>Think. Make.<br><span class="scribble">Make it better.</span></h2><p>Good game experiences are built through collaboration and iteration.</p></div><div class="process-steps"><div><span>01</span><strong>Understand</strong><small>Player needs & goals</small></div><b>→</b><div><span>02</span><strong>Build & test</strong><small>Design, test, iterate</small></div><b>→</b><div><span>03</span><strong>Learn</strong><small>Validate & improve</small></div></div></div></section>
+    <section class="tools-section shell"><div class="tools-intro"><p class="kicker">MY TOOLKIT</p><h2>Tools I work with <span>✳</span></h2><p>Edit this list to match the tools you actually use.</p></div><div class="tool-chips"><span>◈ Jira</span><span>☑ TestRail</span><span>✿ Figma</span><span>◈ Unity</span><span>▦ Google Sheets</span><span>⊞ Excel</span></div></section>
+    <section class="about-section shell" id="about"><div class="about-avatar" aria-hidden="true"><span>✦</span><span>YOU</span></div><div class="about-copy"><p class="kicker">A LITTLE ABOUT ME</p><h2>Hi, I'm <span id="aboutName">Your Name</span>!</h2><p>I'm a game professional with hands-on experience in quality assurance and game design. I enjoy turning complex systems into clear, enjoyable player experiences — and I'm expanding my skills in ads monetization.</p><p class="about-note">Make this introduction yours: add your favorite game genres, real projects and personal achievements.</p></div></section>
+    <section class="contact-section" id="contact"><div class="shell contact-layout"><div><p class="kicker">LET'S MAKE SOMETHING GREAT</p><h2>Have a project in mind?<br><span>Let's talk games!</span></h2><p>Open to Game QA, Game Design and Ads Monetization opportunities.</p></div><div class="contact-actions"><a class="btn btn-light" id="emailLink" href="mailto:hello@example.com">Say hello ↗</a><a id="linkedinLink" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a></div></div></section>
+  </main>
+  <footer class="footer shell"><span>© <span id="year"></span> <span id="footerName">Your Name</span>. Made with care <span class="heart">♥</span></span><a href="#top">Back to top ↑</a></footer>
+  <dialog id="projectDialog" class="project-dialog" aria-labelledby="dialogTitle"><div class="dialog-inner"><button type="button" class="close-dialog" id="closeDialog" aria-label="Close case study">✕</button><span id="dialogLabel" class="dialog-tag">CASE STUDY</span><h2 id="dialogTitle"></h2><p id="dialogSummary" class="dialog-summary"></p><div id="dialogBody" class="dialog-body"></div><div class="dialog-footer"><span>Portfolio case-study template • Replace with actual work</span><button type="button" class="btn btn-primary" id="dialogDone">Back to projects ↑</button></div></div></dialog>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
