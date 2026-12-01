@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#fcf8f1" />
+  <meta name="description" content="Selected Game QA, Game Design and Ads Monetization projects." />
+  <title>Projects — Playful Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="project-index-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top"><div class="shell nav-wrap">
+    <a class="brand" href="index.html" aria-label="Home"><span class="brand-icon">✿</span><span>Cahu<span class="brand-coral">.</span>portfolio</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-controls="mainNav" aria-expanded="false">☰ <span class="sr-only">Toggle menu</span></button>
+    <nav id="mainNav" class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="projects.html" class="nav-active">Projects</a><a href="index.html#expertise">Expertise</a><a href="index.html#process">Process</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+    <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode"><i data-lucide="moon" class="theme-icon theme-icon-moon" aria-hidden="true"></i><i data-lucide="sun" class="theme-icon theme-icon-sun" aria-hidden="true"></i></button>
+  </div></header>
+  <main id="main">
+    <section class="page-hero shell"><p class="kicker">A LITTLE BIT OF WHAT I DO</p><h1>Selected <span class="scribble">projects.</span> <span class="tiny-confetti">✳</span></h1><p>Case-study structures for quality, design and monetization. Replace template text with verified project evidence as it becomes available.</p></section>
+    <section class="projects-section shell" aria-labelledby="projects-title"><h2 id="projects-title" class="sr-only">Project filters</h2>
+      <div class="projects-toolbar"><div class="filters" id="projectFilters" role="group" aria-label="Filter projects"><button type="button" data-filter="all" class="active" aria-pressed="true">All work <span id="allCount">0</span></button><button type="button" data-filter="qa" aria-pressed="false">Game QA</button><button type="button" data-filter="design" aria-pressed="false">Game Design</button><button type="button" data-filter="ads" aria-pressed="false">Ads Monetization</button></div><p class="project-count" id="projectCount" aria-live="polite"></p></div>
+      <div class="projects-grid" id="projectGrid"></div>
+      <p class="empty-state" id="projectEmpty" hidden>No projects match this filter yet.</p>
+      <p class="projects-note">✳ Project content is intentionally labelled as a template or personal study until verified information is added.</p>
+    </section>
+  </main>
+  <footer class="footer shell"><span>© <span id="year"></span> <span id="footerName">Your Name</span>. Made with care <span class="heart">♥</span></span><a href="#top">Back to top ↑</a></footer>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script><script src="js/config.js"></script><script src="data/projects.js"></script><script src="js/site.js"></script><script src="js/projects-page.js"></script>
+</body>
+</html>
