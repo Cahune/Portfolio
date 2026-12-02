@@ -204,8 +204,9 @@
     .filters button.active{color:white;background:var(--coral);border-color:var(--coral)}
     .project-count{color:#a09197;font-size:12px}
     .projects-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
-    .project-card{background:white;border:1px solid #eee4df;border-radius:25px;box-shadow:var(--shadow);overflow:hidden;transition:.2s}
+    .project-card{display:block;color:inherit;text-decoration:none;background:white;border:1px solid #eee4df;border-radius:25px;box-shadow:var(--shadow);overflow:hidden;transition:.2s}
     .project-card:hover{transform:translateY(-5px);box-shadow:0 20px 35px rgba(65,45,40,.1)}
+    .project-card:focus-visible{outline:3px solid var(--coral);outline-offset:4px}
     .project-card[hidden]{display:none}
     .project-art{height:218px;position:relative;overflow:hidden;display:grid;place-items:center}
     .art-overline{position:absolute;top:17px;left:18px;z-index:2;background:#ffffffc9;border-radius:20px;padding:5px 11px;font-weight:900;font-size:10px;letter-spacing:1.5px}

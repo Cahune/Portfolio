@@ -19,7 +19,7 @@
   function cardMarkup(project) {
     const firstCategory = project.categories[0];
     const labels = project.categories.map(category => `<span class="type-pill ${pillClass[category] || ''}">${categoryLabel[category] || category}</span>`).join('');
-    return `<article class="project-card"><div class="project-art ${project.coverClass}">${artMarkup(project)}</div><div class="project-info"><div class="project-meta">${labels}<span>${project.status === 'verified' ? 'Verified project' : project.status === 'personal-study' ? 'Personal study' : 'Template structure'}</span></div><h3>${project.title}</h3><p>${project.summary}</p><a class="project-link" href="project.html?id=${encodeURIComponent(project.slug)}">Explore case study <span aria-hidden="true">↗</span></a></div></article>`;
+    return `<a class="project-card" href="project.html?id=${encodeURIComponent(project.slug)}"><div class="project-art ${project.coverClass}">${artMarkup(project)}</div><div class="project-info"><div class="project-meta">${labels}<span>${project.status === 'verified' ? 'Verified project' : project.status === 'personal-study' ? 'Personal study' : 'Template structure'}</span></div><h3>${project.title}</h3><p>${project.summary}</p><span class="project-link">Explore case study <span aria-hidden="true">↗</span></span></div></a>`;
   }
 
   function renderProjects(selected = 'all') {

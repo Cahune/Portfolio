@@ -4,7 +4,7 @@
   const cards = window.PortfolioProjectCards;
   if (!grid || !cards) return;
 
-  const featuredSlugs = ['qa', 'design', 'ads'];
+  const featuredSlugs = ['run-from-tsunami', 'qa', 'design', 'ads'];
   grid.innerHTML = featuredSlugs
     .map(slug => projects.find(project => project.slug === slug))
     .filter(Boolean)

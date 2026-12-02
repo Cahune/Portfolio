@@ -1,0 +1,35 @@
+/* Additional component styles for detailed, data-driven case studies. */
+.case-overview{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0 36px}
+.case-overview-card,.case-stat-card,.case-example,.case-finding{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px;min-width:0}
+.case-overview-card{display:flex;flex-direction:column;gap:8px;min-height:96px}
+.case-overview-label,.case-stats span{display:block;font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.case-overview-value{display:block;font-size:14px;line-height:1.45;overflow-wrap:anywhere}
+.case-stat-wrap{margin:32px 0 40px}
+.case-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-top:16px}
+.case-stat-card{display:flex;min-height:116px;flex-direction:column;justify-content:center;gap:8px}
+.case-stats strong{font:900 clamp(25px,3vw,39px)/1 Nunito,sans-serif;color:var(--ink);display:block}
+.case-disclaimer{font-size:12px;color:var(--muted);margin-top:16px}
+.case-table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:18px}
+.case-table{width:100%;border-collapse:collapse;background:var(--paper);text-align:left;font-size:14px}
+.case-table th,.case-table td{padding:14px 17px;border-bottom:1px solid var(--line)}
+.case-table th{font-weight:900}
+.case-table thead{background:var(--blue);color:#324d62}
+.case-table .numeric{text-align:right;font-variant-numeric:tabular-nums}
+.case-table tbody tr:last-child th,.case-table tbody tr:last-child td{border-bottom:0}
+.case-result-pass{color:#4d8b55;font-weight:900}
+.case-result-fail{color:#c45546;font-weight:900}
+.case-examples,.case-findings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.detail-sections + .detail-section,.detail-section + .detail-section{margin-top:20px}
+.case-example-top{display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:800;font-size:12px;color:var(--muted)}
+.case-result{border-radius:30px;padding:4px 11px;background:#def3dd;color:#36743c}
+.case-result.fail{background:#ffe0da;color:#a64032}
+.case-example h3,.case-finding h3{font-size:20px;letter-spacing:-.5px;margin:14px 0 8px}
+.case-example p,.case-finding p{font-size:14px;color:var(--muted);margin:0}
+.case-finding-label{font-size:11px;letter-spacing:1px;text-transform:uppercase;font-weight:900;color:var(--coral-deep)}
+.case-store{display:flex;justify-content:space-between;align-items:center;gap:24px;margin:40px 0;padding:28px;background:var(--blue);border-radius:24px;color:#29394d}
+.case-store h2{font-size:28px;margin:4px 0}
+.case-store p:not(.kicker){margin:0;color:#4d6475;font-size:14px}
+.case-store-actions{display:flex;flex-wrap:wrap;gap:10px}
+.case-coming-soon{padding:12px 18px;border:1px dashed #8eafc5;border-radius:30px;font-size:13px}
+@media(max-width:800px){.case-overview,.case-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.case-store{flex-direction:column;align-items:flex-start}}
+@media(max-width:560px){.case-overview,.case-stats,.case-examples,.case-findings{grid-template-columns:1fr}.case-table{min-width:560px}.case-overview-card,.case-stat-card{padding:17px}}
